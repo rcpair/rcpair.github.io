@@ -6,10 +6,10 @@
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0f1117">
 <title>Privacy | RC Pair</title>
-<meta name="description" content="How RC Pair handles data. We run no server for pairing. Apart from a daily app version check you can turn off, nothing about your device comes to us unless you email us, share crash reports with developers or test RC Pair through TestFlight.">
+<meta name="description" content="How RC Pair handles pairing, computer app accounts, billing and version checks, and what this website stores in your browser.">
 <link rel="canonical" href="https://rcpair.si/privacy.html">
 <meta property="og:title" content="RC Pair privacy">
-<meta property="og:description" content="How RC Pair handles data. We run no server for pairing. Apart from a daily app version check you can turn off, nothing about your device comes to us unless you email us, share crash reports with developers or test RC Pair through TestFlight.">
+<meta property="og:description" content="How RC Pair handles pairing, computer app accounts, billing and version checks, and what this website stores in your browser.">
 <meta property="og:url" content="https://rcpair.si/privacy.html">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://rcpair.si/brand/og.png">
@@ -45,7 +45,7 @@
       <p class="eyebrow">Privacy</p>
       <h1>RC Pair privacy</h1>
       <p class="date">Effective 15 November 2026</p>
-      <p class="summary">RC Pair pairs your iPhone or iPad with a computer you own. We run no server for pairing. Apart from a daily app version check you can turn off, nothing about your device, its screen or the pairing comes to us unless you email us, share crash reports with developers or test RC Pair through TestFlight. If you email us, we use that email only to answer you and fix what you report.</p>
+      <p class="summary">RC Pair pairs your iPhone or iPad with a computer you own. The pairing key goes directly to the computer you choose. The iPhone app needs no RC Pair account. It sends a daily version check you can turn off. If you buy or set up the computer app, we keep the records described under <a href="#account">Your RC Pair account</a>. Apple may also send us crash reports or TestFlight feedback. If you email us, we use that email only to answer you and fix what you report.</p>
       <a class="next" href="#device">Next: What stays on your device →</a>
     </header>
   </div>
@@ -57,6 +57,7 @@
           <li><a href="#device">What stays on your device</a></li>
           <li><a href="#network">What your network can see</a></li>
           <li><a href="#computer">Your computer and your agent</a></li>
+          <li><a href="#account">Your RC Pair account</a></li>
           <li><a href="#never">What we don't receive unless you send it</a></li>
           <li><a href="#apple">Apple's part</a></li>
           <li><a href="#email">If you email us</a></li>
@@ -116,12 +117,29 @@
       <p>RC Pair sends the pairing key only to computers you choose, one at a time, and only when you confirm each one. On that computer you run the RC Pair computer app (<code>rcpair receive</code>), which shows a QR code. Scan it with the Camera app, or copy its link and tap <b>Paste link</b> in RC Pair. RC Pair then shows a sheet with that computer's name and address. The pairing is not sent until you tap <b>Send</b>.</p>
       <p>To list computers you can add, RC Pair looks for RC Pair computers on your local network. This search does not announce your device. RC Pair announces itself only while you set up and pair, as described under <a href="#network">What your network can see</a>.</p>
       <p>RC Pair sends only to a private address, on your own network or on a private network such as Tailscale. It encrypts the pairing for that computer alone. If the link gives a computer name instead of an address, RC Pair asks the DNS server your device uses for that name's address before it shows the sheet. That server can be outside your private network, such as your carrier's.</p>
-      <p>Your computer receives the pairing key, this device's name, model and device ID, the RC Pair version, and a copy of your consent record. The copy leaves out whether this is an iPhone or iPad. The computer app saves them in two files, set so only your user account can read them. By default they go in a .rcpair folder in your home folder. It also notes the network address this device sent from and the time the pairing arrived. It prints the device's name, model, address and ID in the terminal, so if an agent runs <code>rcpair receive</code>, the agent sees them. The older pairing script on GitHub can also run a command when a pairing arrives, and that command gets both files. None of it comes to us.</p>
+      <p>Your computer receives the pairing key, this device's name, model and device ID, the RC Pair version, and a copy of your consent record. The copy leaves out whether this is an iPhone or iPad. The computer app saves them in two files, set so only your user account can read them. By default they go in a .rcpair folder in your home folder. It also notes the network address this device sent from and the time the pairing arrived. It prints the device's name, model, address and ID in the terminal, so if an agent runs <code>rcpair receive</code>, the agent sees them. The older pairing script on GitHub can also run a command when a pairing arrives, and that command gets both files. The pairing key and consent record stay on your devices.</p>
       <p>The pairing key works like a key to this device. Software on a computer that holds it, including any AI agent you run there, can see the screen and control it, the same as someone holding it. It can also list, open, install and remove apps, see running processes, read the system log and crash logs, read and change the clipboard, set a simulated location and restart the device. Apple's developer services on a paired device also include backup and network capture. Treat the key as full access to this device.</p>
       <p>You run that computer and the agent. We do not. Your agent may send what it sees to the company that runs it, under that company's own privacy terms. Your private network provider carries traffic between this device and your computer under its own privacy terms.</p>
-      <p>If the software on your computer tells RC Pair a session has started, RC Pair shows a Live Activity on the Lock Screen and in the Dynamic Island with the name that computer gives itself. RC Pair cannot tell on its own that it is being controlled. The name is never sent to us. iOS may also show it on a paired Apple Watch or Mac. The RC Pair computer app starts it when an agent begins driving the device. Other tools may not, and then you will not see it. You can always stop control on the device.</p>
+      <p>If the software on your computer tells RC Pair a session has started, RC Pair shows a Live Activity on the Lock Screen and in the Dynamic Island with the name that computer gives itself. RC Pair cannot tell on its own that it is being controlled. iOS may also show it on a paired Apple Watch or Mac. The RC Pair computer app starts it when an agent begins driving the device. Other tools may not, and then you will not see it. You can always stop control on the device.</p>
       <p>When you start a screen broadcast, RC Pair sends pictures of this device's screen, encrypted and never with sound, to the computer you linked for it, over your private network. None of it comes to us. When you open a computer's screen in RC Pair, it loads that computer's viewer page over HTTPS and keeps no cookies or site data after you close it.</p>
       <p>The computer app also sets up Apple's developer disk image. If none is present, it downloads a pinned copy from GitHub (raw.githubusercontent.com) onto your computer and checks every file against fixed checksums. We host nothing and do not receive it. To prepare the image for your device it contacts Apple's signing server, which receives your device's identifiers. You can turn the download off with the setting RCPAIR_DDI_FETCH=0 and copy the image from Xcode on a Mac instead. This version of the computer app sends us no diagnostics.</p>
+        </div>
+      </details>
+      <a class="next" href="#account">Next: Your RC Pair account →</a>
+    </section>
+
+    <section class="block" aria-labelledby="account-h">
+      <details class="sec" id="account">
+        <summary><h2 id="account-h">Your RC Pair account</h2></summary>
+        <div class="section-body">
+          <p>When you buy or set up the computer app, our account server at setup.rcpair.si keeps the following information.</p>
+          <ul>
+            <li>Your account email address, so we can send you setup emails through our email provider.</li>
+            <li>Your Stripe customer and subscription records, so we can bill you. Stripe processes your payments.</li>
+            <li>Each linked computer's public key and label, its app version and whether it has paired with a phone. We use these to link the computer to your account and track its setup.</li>
+            <li>A hashed identifier for each phone, plus the first and last times we saw it. The hash lets us recognize the same phone and enforce your account's phone limit.</li>
+            <li>Connection tokens to link computers to your account, and session tokens to keep you signed in.</li>
+          </ul>
         </div>
       </details>
       <a class="next" href="#never">Next: What we don't receive unless you send it →</a>
@@ -135,10 +153,10 @@
       <ul>
         <li>Your screen or anything on it, except screenshots you choose to attach to an email or TestFlight feedback.</li>
         <li>The pairing key.</li>
-        <li>Your device's name, model, ID or network addresses, unless you send them in a support email. Crash reports and TestFlight data from Apple do include details about the device, such as its model and iOS version.</li>
+        <li>Your device's name, model, ID or network addresses, unless you send them in a support email. For computer app accounts we keep the hashed phone identifier described above. Crash reports and TestFlight data from Apple do include details about the device, such as its model and iOS version.</li>
         <li>Your passcode or Apple Account password. RC Pair never asks for them.</li>
       </ul>
-      <p>RC Pair has no ads and no outside code that collects data. There is nothing to sign up for. Rising Creek receives no data from RC Pair beyond what is described on this page. The computer app itself connects to GitHub and to Apple's signing server as described above, and we do not receive what it sends. We do not sell or share personal information.</p>
+      <p>RC Pair has no ads and no outside code that collects data. The iPhone app needs no RC Pair account. Setup for the computer app uses <a href="#account">your RC Pair account</a>. The computer app itself connects to GitHub and to Apple's signing server as described above, and we do not receive what it sends. We do not sell personal information.</p>
       <p>Once a day, starting the day after you install, RC Pair sends our counter at t.rcpair.si the app version and build, your App Store country (or unknown), whether the app came from the App Store or TestFlight, and a random install ID. The install ID is made for this installation. It is not linked to your name, your device ID or any account. Our server records this with the time and the app name and system version that iOS adds to the request. It removes the last part of your IP address before anything is saved. We use these records for analytics, to count how many installs run each version, and we delete them after 12 months. Our legal basis is our legitimate interest in knowing which versions are in use. To stop it, turn off Send app version once a day in RC Pair's Settings.</p>
       <p>These companies handle personal data connected with RC Pair. Porkbun, in the US, receives email sent to support@rcpair.si and forwards it to our Microsoft 365 mailbox. Microsoft, in the US, stores that email for us. Each gets your email address, what you write and anything you attach. GitHub, in the US, hosts this website and gets your IP address when you visit it. DigitalOcean, in the US, hosts the server that counts visits to this website and RC Pair's daily app version checks, and stores the records described on this page. Apple handles crash reports and TestFlight data under its own terms.</p>
         </div>
@@ -236,7 +254,7 @@
         <summary><h2 id="rights-h">Your rights</h2></summary>
         <div class="section-body">
 
-      <p>The personal data we hold is email you send us, the visit records described under This website, the daily app version records, and the crash reports, TestFlight data and TestFlight tester details Apple passes to us. GitHub keeps its own records of visits to this website, and we cannot see them. You can ask for access, correction, deletion, restriction or a portable copy, and you can object to our use of it. Crash reports do not name you, so we may not be able to find yours. Visit records do not name you either and keep only part of your IP address. Email <a href="mailto:support@rcpair.si?subject=RC%20Pair%20question">support@rcpair.si</a> and we will answer within one month.</p>
+      <p>The personal data we hold includes the records listed under <a href="#account">Your RC Pair account</a>, email you send us, the visit records described under This website, the daily app version records, and the crash reports, TestFlight data and TestFlight tester details Apple passes to us. GitHub keeps its own records of visits to this website, and we cannot see them. You can ask for access, correction, deletion, restriction or a portable copy, and you can object to our use of it. Crash reports do not name you, so we may not be able to find yours. Visit records do not name you either and keep only part of your IP address. Email <a href="mailto:support@rcpair.si?subject=RC%20Pair%20question">support@rcpair.si</a> and we will answer within one month.</p>
       <p>Everything else stays on your device, its backups or your computer, so you control it directly.</p>
       <p>If you are in the EU or UK, you can complain to your data protection authority. In the UK that is the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
         </div>
