@@ -158,7 +158,7 @@
         <ul class="needs">
           <li>
             <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="6" y="2" width="10" height="18" rx="2.6" fill="none" stroke="#e4e4e7" stroke-width="2"/><circle cx="16" cy="9" r="3" fill="#FF5600"/></svg></span>
-            <div><b>An iPhone or iPad you own, and your own Apple account</b><span>iOS or iPadOS 17 or later. On 26 or later RC Pair keeps running while you are in Settings. On 17 to 25 it gets about 30 seconds after you leave it, so go straight to Settings.</span></div>
+            <div><b>An iPhone or iPad you own, and your own Apple account</b><span>iOS or iPadOS 17 or later. iOS may stop RC Pair about 30 seconds after you leave it, so when you pair, go straight to Settings.</span></div>
           </li>
           <li>
             <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 9a11 11 0 0 1 16 0M6 12.4a6.6 6.6 0 0 1 10 0" fill="none" stroke="#e4e4e7" stroke-width="2" stroke-linecap="round"/><circle cx="11" cy="16.5" r="2.2" fill="#FF5600"/></svg></span>
@@ -411,8 +411,10 @@
               </svg>
             </div>
             <div class="txt">
-              <p>In RC Pair, tap Start, then go back to <b>Settings &gt; Privacy &amp; Security &gt; Developer Mode</b>.
-                Under Other Devices, tap RC Pair, then tap Pair. iOS may ask for your passcode. RC Pair shows a
+              <p>First open <b>Settings &gt; Privacy &amp; Security &gt; Developer Mode</b>, then come back to RC Pair.
+                Tap Start and go straight back to Settings. iOS may stop RC Pair about 30 seconds after you leave it,
+                so within about 30 seconds, tap RC Pair under Other Devices, then tap Pair. If RC Pair is not there,
+                go back to RC Pair and tap Start once more. iOS may ask for your passcode. RC Pair shows a
                 6-digit code. Type it into Settings, and RC Pair shows Paired.</p>
               <p>With the default setting, only this device can pair.</p>
             </div>
@@ -563,7 +565,7 @@
         <div>
           <ol class="stoplist">
             <li><span><b>Turn off Developer Mode</b> in Settings &gt; Privacy &amp; Security. Control stops.</span></li>
-            <li><span><b>Delete the pairing</b> on every computer you sent one to. On a Mac set up with the RC Pair installer, run <code>sudo "/Applications/RC Pair.app/Contents/MacOS/rcpair" service forget</code> with this device's ID. On Windows, run <code>rcpair service forget</code> with this device's ID in a terminal opened as administrator. Stop all access in the RC Pair window keeps the key. With the Linux download, run <code>rcpair forget</code> with this device's name or ID. It deletes this device's files in ~/.rcpair. If Developer Mode is turned on again, a computer that still has the key may be able to connect again.</span></li>
+            <li><span><b>Delete the pairing</b> on every computer you sent one to. On a Mac set up with the RC Pair installer, run <code>sudo "/Applications/RC Pair.app/Contents/Resources/bin/rcpair" service forget</code> with this device's ID. On Windows, run <code>rcpair service forget</code> with this device's ID in a terminal opened as administrator. Stop all access in the RC Pair window keeps the key. With the Linux download, run <code>rcpair forget</code> with this device's name or ID. It deletes this device's files in ~/.rcpair. If Developer Mode is turned on again, a computer that still has the key may be able to connect again.</span></li>
             <li><span><b>Tap Delete RC Pair data on this device</b> in the app. It removes RC Pair's identity and keys, any pairing not yet sent and your consent record. Do this before you remove the app, because RC Pair's keys can stay on the device after it is removed.</span></li>
           </ol>
           <p class="dim" style="margin-top:16px">Turning off Wi-Fi also stops control while it is off.</p>
