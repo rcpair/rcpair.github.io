@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0f1117">
+<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1117" media="(prefers-color-scheme: dark)">
 <title>Privacy | RC Pair</title>
 <meta name="description" content="How RC Pair handles pairing, computer app accounts, billing and version checks, and what this website stores in your browser.">
 <link rel="canonical" href="https://rcpair.si/privacy.html">
@@ -24,7 +25,7 @@
 <header class="site-header">
   <nav class="wrap site-nav" aria-label="Main">
     <div class="brand-row">
-      <a class="logo lockup" href="./"><img src="brand/lockup-dark.svg" alt="RC Pair" width="808" height="260"></a>
+      <a class="logo lockup" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/lockup-dark.svg"><img src="brand/lockup.svg" alt="RC Pair" width="808" height="260"></picture></a>
       <a class="family" href="https://treadconnection.si/">Part of Tread Connection</a>
     </div>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -46,7 +47,6 @@
       <h1>RC Pair privacy</h1>
       <p class="date">Effective 15 November 2026</p>
       <p class="summary">RC Pair pairs your iPhone or iPad with a computer you own. The pairing key goes directly to the computer you choose. The iPhone app needs no RC Pair account. It sends a daily version check you can turn off. If you buy or set up the computer app, we keep the records described under <a href="#account">Your RC Pair account</a>. Apple may also send us crash reports or TestFlight feedback. If you email us, we use that email only to answer you and fix what you report.</p>
-      <a class="next" href="#device">Next: What stays on your device →</a>
     </header>
   </div>
 </div>
@@ -95,7 +95,6 @@
       <p>RC Pair asks for Face ID or your passcode before it links a computer, approves an agent, lets a computer see this device's screen, opens a computer's screen or turns off the control indicator. iOS checks it on the device and RC Pair never sees your face data or passcode.</p>
         </div>
       </details>
-      <a class="next" href="#network">Next: What your network can see →</a>
     </section>
 
     <section class="block" aria-labelledby="network-h">
@@ -106,7 +105,6 @@
       <p>While you set up and pair, other devices on your Wi-Fi network can see that RC Pair is running on this device. They see this device's network address and an identifier that stays the same, even if you reinstall RC Pair, until you tap <b>Delete RC Pair data on this device</b>. This stops when setup ends, and each broadcast lasts at most 10 minutes.</p>
         </div>
       </details>
-      <a class="next" href="#computer">Next: Your computer and your agent →</a>
     </section>
 
     <section class="block" aria-labelledby="computer-h">
@@ -125,7 +123,6 @@
       <p>The computer app also sets up Apple's developer disk image. If none is present, it downloads a pinned copy from GitHub (raw.githubusercontent.com) onto your computer and checks every file against fixed checksums. We host nothing and do not receive it. To prepare the image for your device it contacts Apple's signing server, which receives your device's identifiers. You can turn the download off with the setting RCPAIR_DDI_FETCH=0 and copy the image from Xcode on a Mac instead. This version of the computer app sends us no diagnostics.</p>
         </div>
       </details>
-      <a class="next" href="#account">Next: Your RC Pair account →</a>
     </section>
 
     <section class="block" aria-labelledby="account-h">
@@ -142,7 +139,6 @@
           </ul>
         </div>
       </details>
-      <a class="next" href="#never">Next: What we don't receive unless you send it →</a>
     </section>
 
     <section class="block" aria-labelledby="never-h">
@@ -161,7 +157,6 @@
       <p>These companies handle personal data connected with RC Pair. Porkbun, in the US, receives email sent to support@rcpair.si and forwards it to our Microsoft 365 mailbox. Microsoft, in the US, stores that email for us. Each gets your email address, what you write and anything you attach. GitHub, in the US, hosts this website and gets your IP address when you visit it. DigitalOcean, in the US, hosts the server that counts visits to this website and RC Pair's daily app version checks, and stores the records described on this page. Apple handles crash reports and TestFlight data under its own terms.</p>
         </div>
       </details>
-      <a class="next" href="#apple">Next: Apple's part →</a>
     </section>
 
     <section class="block" aria-labelledby="apple-h">
@@ -178,7 +173,6 @@
       <p>Our legal basis for crash reports and TestFlight data is our legitimate interest in fixing the app. Crash reports stay in Apple's tools, and Apple keeps them under its own terms.</p>
         </div>
       </details>
-      <a class="next" href="#email">Next: If you email us →</a>
     </section>
 
     <section class="block" aria-labelledby="email-h">
@@ -203,7 +197,6 @@
       <p>Email to support@rcpair.si goes to Porkbun, in the US, which forwards it to our Microsoft 365 mailbox. Microsoft, in the US, stores it there for us. Both get your email address, what you write and anything you attach. Our reply comes from a Rising Creek Construction email address.</p>
         </div>
       </details>
-      <a class="next" href="#site">Next: This website →</a>
     </section>
 
     <section class="block" aria-labelledby="site-h">
@@ -216,7 +209,6 @@
       <p>GitHub, in the US, hosts the pages themselves on GitHub Pages. When you visit, GitHub gets your IP address, the page you ask for and your browser type. When you open RC Pair, it checks rcpair.si for app updates, at most about every 6 hours, so GitHub also gets your device's IP address then. GitHub logs and stores visitors' IP addresses for security, whether or not they are signed in to GitHub, and describes its practices in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. We do not receive or keep those logs. Our legal basis for using GitHub is our legitimate interest in running a secure site.</p>
         </div>
       </details>
-      <a class="next" href="#stop">Next: How to stop and delete →</a>
     </section>
 
     <section class="block" aria-labelledby="stop-h">
@@ -235,7 +227,6 @@
       <p class="note">Didn't set this up? Turn off Developer Mode, change your passcode and delete RC Pair. <a href="https://stopstalkerware.org">stopstalkerware.org</a> can help.</p>
         </div>
       </details>
-      <a class="next" href="#children">Next: Children →</a>
     </section>
 
     <section class="block" aria-labelledby="children-h">
@@ -246,7 +237,6 @@
       <p>RC Pair is for people 18 and older, and it asks you to confirm your age before setup. It is not meant for children, and we do not knowingly collect personal information from anyone under 13. If we learn that a child has emailed us, we will delete the message. A parent can also ask us to.</p>
         </div>
       </details>
-      <a class="next" href="#rights">Next: Your rights →</a>
     </section>
 
     <section class="block" aria-labelledby="rights-h">
@@ -259,7 +249,6 @@
       <p>If you are in the EU or UK, you can complain to your data protection authority. In the UK that is the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
         </div>
       </details>
-      <a class="next" href="#who">Next: Who is responsible →</a>
     </section>
 
     <section class="block" aria-labelledby="who-h">
@@ -270,7 +259,6 @@
       <p>RC Pair is published by Rising Creek Construction LLC, a Texas company. It is responsible for the personal data described on this page. Reach us at <a href="mailto:support@rcpair.si?subject=RC%20Pair%20question">support@rcpair.si</a>.</p>
         </div>
       </details>
-      <a class="next" href="#changes">Next: Changes to this page →</a>
     </section>
 
     <section class="block" aria-labelledby="changes-h">
@@ -281,17 +269,16 @@
       <p>If we change how RC Pair handles data, we will update this page and its date before the change reaches the app.</p>
         </div>
       </details>
-      <a class="next" href="computer.html">Next: Computer app →</a>
     </section>
   </main>
 </div>
 <footer class="dark">
   <div class="wrap">
     <div class="foot-top">
-      <a class="lockup" href="./"><img src="brand/lockup-dark.svg" alt="RC Pair" width="808" height="260"></a>
+      <a class="lockup" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/lockup-dark.svg"><img src="brand/lockup.svg" alt="RC Pair" width="808" height="260"></picture></a>
       <div class="foot-links">
         <a href="./#how">How it works</a>
-        <a href="./#consent">Consent design</a>
+        <a href="./#consent">Consent</a>
         <a href="privacy.html">Privacy</a>
         <a href="mailto:support@rcpair.si?subject=RC%20Pair%20misuse%20report" data-t="report-misuse">Report misuse</a>
       </div>
