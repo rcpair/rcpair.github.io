@@ -15,7 +15,7 @@ RC Pair is made by Rising Creek Construction LLC, a commercial general contracto
 - About five minutes on the device to pair. It restarts once.
 
 ## Safety
-- The pairing goes to one computer, only after you check its name and tap Send.
+- The pairing goes to one computer at a time, only after you check its name and tap Send.
 - Once paired, that computer holds a key to the device. Treat it as full access. Pair only a device you own, or one whose user knows and agreed. For people 18 and older.
 - It is not a jailbreak, and it does not include or host any Apple software.
 - How to stop control: https://rcpair.si/#stop
