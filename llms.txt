@@ -1,0 +1,26 @@
+# RC Pair
+
+RC Pair pairs your iPhone or iPad with a Windows, Linux or Mac computer you choose, over your own network. An agent or program you run on that computer can then see the device's screen and tap and type on it. No mirroring window, and no Mac has to stay on.
+
+RC Pair is made by Rising Creek Construction LLC, a commercial general contractor in Springtown, Texas, and is part of Tread Connection (https://treadconnection.si/).
+
+## What it is
+- RC Pair for iPhone and iPad, on the App Store: https://apps.apple.com/app/id6822097686. iOS or iPadOS 17 or later, your own Apple account.
+- The RC Pair computer app for Windows, Mac and Linux: https://rcpair.si/computer.html. Plans and sign-up: https://setup.rcpair.si/
+- RC Pair does not include an agent. You bring your own, such as Claude Code or Codex.
+
+## What you need
+- Wi-Fi, or a hotspot from another phone. The device's own cellular data does not work.
+- Apple's developer disk image on your computer, once per device and after iOS updates. The computer app can copy it from Xcode on a Mac or download a pinned public GitHub copy.
+- About five minutes on the device to pair. It restarts once.
+
+## Safety
+- The pairing goes to one computer, only after you check its name and tap Send.
+- Once paired, that computer holds a key to the device. Treat it as full access. Pair only a device you own, or one whose user knows and agreed. For people 18 and older.
+- It is not a jailbreak, and it does not include or host any Apple software.
+- How to stop control: https://rcpair.si/#stop
+
+## More
+- FAQ: https://rcpair.si/#faq
+- Privacy: https://rcpair.si/privacy.html
+- Support: support@rcpair.si
