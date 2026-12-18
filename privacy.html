@@ -131,12 +131,14 @@
         <div class="section-body">
           <p>When you buy or set up the computer app, our account server at setup.rcpair.si keeps the following information.</p>
           <ul>
-            <li>Your account email address, so we can send you setup emails through our email provider.</li>
-            <li>Your Stripe customer and subscription records, so we can bill you. Stripe processes your payments.</li>
+            <li>Your account email address and a record of the setup emails we sent to it. We send them through our email provider.</li>
+            <li>Your subscription: Stripe's ID for it, your plan, whether it is active and the date it is paid through. Stripe processes your payments and keeps your customer record.</li>
             <li>Each linked computer's public key and label, its app version and whether it has paired with a phone. We use these to link the computer to your account and track its setup.</li>
-            <li>A hashed identifier for each phone, plus the first and last times we saw it. The hash lets us recognize the same phone and enforce your account's phone limit.</li>
-            <li>Connection tokens to link computers to your account, and session tokens to keep you signed in.</li>
+            <li>A hashed identifier for each phone, plus the first and last times we saw it. The hash lets us recognize the same phone and enforce your account's phone limit. If you remove a phone from your account, we keep its hashed identifier so it stays removed.</li>
+            <li>Hashed connection codes that link computers to your account, and hashed session tokens that keep you and your computers signed in.</li>
+            <li>When you ask for a setup email, hashed forms of your network address and email address. We use them only to limit repeat requests, and old ones are cleared as new requests arrive.</li>
           </ul>
+          <p>Rising Creek also runs Tread Connection. This server asks Tread Connection whether your email belongs to a member, to see if RC Pair is included for you. If you use Tread Connection, it can ask this server for your RC Pair plan, its status and how many computers and phones you have linked.</p>
         </div>
       </details>
     </section>
@@ -217,7 +219,7 @@
         <div class="section-body">
 
       <ul>
-        <li>To stop remote control right away, turn off Developer Mode in Settings &gt; Privacy &amp; Security. Then delete the pairing on every computer you sent one to. On a Mac set up with the RC Pair installer, run <code>sudo "/Applications/RC Pair.app/Contents/Resources/bin/rcpair" service forget</code> with this device's ID. On Windows, run <code>rcpair service forget</code> with this device's ID in a terminal opened as administrator. Stop all access in the RC Pair window ends access but keeps the pairing key. With the Linux download, run <code>rcpair forget</code> with this device's name or ID. It deletes this device's files in ~/.rcpair, named with this device's ID. If Developer Mode is turned on again, a computer that still has the key may be able to connect again.</li>
+        <li>To stop remote control right away, turn off Developer Mode in Settings &gt; Privacy &amp; Security. Then delete the pairing on every computer you sent one to. On a Mac with the RC Pair desktop app, run <code>sudo "/Applications/RC Pair.app/Contents/Resources/bin/rcpair" service forget</code> with this device's ID. If you used the command line Mac download (its file name ends in <code>macos.dmg</code>), the path is <code>/Applications/RC Pair.app/Contents/MacOS/rcpair</code> instead. On Windows, run <code>rcpair service forget</code> with this device's ID in a terminal opened as administrator. Stop all access in the RC Pair window ends access but keeps the pairing key. With the Linux download, run <code>rcpair forget</code> with this device's name or ID. It deletes this device's files in ~/.rcpair, named with this device's ID. If Developer Mode is turned on again, a computer that still has the key may be able to connect again.</li>
         <li><b>Delete RC Pair data on this device</b> removes RC Pair's identity and keys, any pairing not yet sent and your consent record. It also removes the names of the computers you sent to, the note that a pairing was sent and your choice for the <b>Only accept pairing from this device</b> switch, which goes back on. It puts setup back at the first step.</li>
         <li><b>Start over</b> removes any pairing not yet sent and your consent record. It puts setup back at the first step. The names of computers you already sent a pairing to stay on this device, and those computers keep their key.</li>
         <li><b>Start over</b> keeps RC Pair's identity, the <b>Only accept pairing from this device</b> switch and the note that a pairing was sent. Settings shows the same RC Pair, and your next pairing uses the same key as the last one. To pair with a new key, use <b>Delete RC Pair data on this device</b> instead.</li>

@@ -36,7 +36,8 @@ test('the privacy page discloses computer app account records', () => {
   assert.ok(account, 'expected an account section');
   for (const term of ['Your RC Pair account', 'setup.rcpair.si', 'email address', 'our email provider',
     'Stripe', 'subscription', 'public key', 'label', 'app version', 'paired with a phone',
-    'hashed identifier', 'first and last', 'phone limit', 'connection tokens', 'session tokens']) {
+    'hashed identifier', 'first and last', 'phone limit', 'remove a phone', 'connection codes', 'session tokens',
+    'setup emails we sent', 'network address', 'Tread Connection']) {
     assert.ok(account.toLowerCase().includes(term.toLowerCase()), `missing disclosure: ${term}`);
   }
   assert.doesNotMatch(privacy, /there is nothing to sign up for/i);
