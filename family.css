@@ -351,4 +351,3 @@ section.setup:has(+ section.setup){padding-bottom:16px}
 .btn-quiet:hover{color:var(--muted)}
 .home .rel{margin:12px 0 0; max-width:34em; font-size:14px; line-height:1.5; color:var(--muted)}
 .why{font-size:14px; color:var(--muted)}
-.home h1{font-size:clamp(32px,4vw,50px)}
