@@ -29,3 +29,22 @@ test('unknown addresses get a real page and /download leads to the computer app'
   assert.match(read('download.html'), /http-equiv="refresh" content="0; url=\/computer\.html"/);
   assert.ok(fs.existsSync(path.join(root, 'computer.html')));
 });
+
+test('the privacy page discloses computer app account records', () => {
+  const privacy = read('privacy.html');
+  const account = privacy.match(/<details[^>]+id="account"[^>]*>([\s\S]*?)<\/details>/)?.[1];
+  assert.ok(account, 'expected an account section');
+  for (const term of ['Your RC Pair account', 'setup.rcpair.si', 'email address', 'our email provider',
+    'Stripe', 'subscription', 'public key', 'label', 'app version', 'paired with a phone',
+    'hashed identifier', 'first and last', 'phone limit', 'counts twice', 'extra phones', 'remove a phone', 'connection codes', 'session tokens',
+    'setup emails we sent', 'network address', 'Tread Connection', 'sign-in cookie', 'until you ask us to delete them']) {
+    assert.ok(account.toLowerCase().includes(term.toLowerCase()), `missing disclosure: ${term}`);
+  }
+  assert.doesNotMatch(privacy, /there is nothing to sign up for/i);
+});
+
+test('both pages explain when a character file is saved in the browser', () => {
+  for (const name of ['index.html', 'privacy.html']) {
+    assert.match(read(name), /characters page<\/a>[^<]*<b>Keep it in this browser<\/b>[^<]*character file[^<]*browser/i);
+  }
+});

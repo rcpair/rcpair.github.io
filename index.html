@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>No Mac needed to drive your iPhone | RC Pair</title>
-<meta name="description" content="RC Pair pairs your iPhone or iPad straight to your own Windows, Linux or Mac computer, so your agent can drive it with no Mac left running. One setup step puts Apple's disk image on the device, from a Mac with Xcode or a pinned public GitHub copy. The app sends us only anonymous usage counts you can turn off. Made by Rising Creek Construction LLC.">
+<meta name="description" content="RC Pair pairs your iPhone or iPad straight to your own Windows, Linux or Mac computer, so your agent can drive it with no Mac left running. One setup step puts Apple's disk image on the device, from a Mac with Xcode or a pinned public GitHub copy. The phone app sends us a daily version check and anonymous usage reports, and you can turn off both. Made by Rising Creek Construction LLC.">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0f1117">
+<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1117" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://rcpair.si/">
 <!-- Open Graph -->
 <meta property="og:title" content="RC Pair">
@@ -22,6 +23,10 @@
 <link rel="icon" href="brand/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
 <link rel="stylesheet" href="family.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://rcpair.si/#maker","name":"Rising Creek Construction LLC","description":"Commercial general contractor in Springtown, Texas. Makes RC Pair and Tread Connection.","url":"https://risingcreek.ai/","address":{"@type":"PostalAddress","addressLocality":"Springtown","addressRegion":"TX","addressCountry":"US"}},
+{"@type":"MobileApplication","name":"RC Pair","url":"https://rcpair.si/","operatingSystem":"iOS 17 or later, iPadOS 17 or later","applicationCategory":"DeveloperApplication","description":"Pairs your iPhone or iPad with a Windows, Linux or Mac computer you choose, over your own network, so an agent or program on that computer can see the screen and tap and type on the device.","publisher":{"@id":"https://rcpair.si/#maker"},"isPartOf":{"@type":"SoftwareApplication","name":"Tread Connection","url":"https://treadconnection.si/"},"sameAs":["https://apps.apple.com/app/id6822097686"]}
+]}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="os-windows" viewBox="0 0 24 24"><path fill="currentColor" d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></symbol>
@@ -31,7 +36,7 @@
 <header class="site-header">
   <nav class="wrap site-nav" aria-label="Main">
     <div class="brand-row">
-      <a class="logo lockup" href="./"><img src="brand/lockup-dark.svg" alt="RC Pair" width="808" height="260"></a>
+      <a class="logo lockup" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/lockup-dark.svg"><img src="brand/lockup.svg" alt="RC Pair" width="808" height="260"></picture></a>
       <a class="family" href="https://treadconnection.si/">Part of Tread Connection</a>
     </div>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -50,130 +55,57 @@
 <!-- Shared drawing parts -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
-    <symbol id="qr" viewBox="-2 -2 25 25"><rect x="-2" y="-2" width="25" height="25" rx="1.5" fill="#fafafa"/><path fill="#18181b" d="M0 0h7v1h-7zM8 0h2v1h-2zM11 0h1v1h-1zM14 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM11 1h2v1h-2zM14 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h1v1h-1zM16 2h3v1h-3zM20 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h3v1h-3zM20 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h2v1h-2zM14 4h1v1h-1zM16 4h3v1h-3zM20 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM11 5h1v1h-1zM14 5h1v1h-1zM20 5h1v1h-1zM0 6h7v1h-7zM9 6h1v1h-1zM11 6h2v1h-2zM14 6h7v1h-7zM8 7h1v1h-1zM10 7h2v1h-2zM0 8h2v1h-2zM4 8h1v1h-1zM9 8h1v1h-1zM11 8h2v1h-2zM14 8h1v1h-1zM16 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM14 9h2v1h-2zM17 9h4v1h-4zM0 10h1v1h-1zM2 10h3v1h-3zM6 10h2v1h-2zM12 10h3v1h-3zM17 10h4v1h-4zM2 11h4v1h-4zM12 11h1v1h-1zM17 11h3v1h-3zM0 12h11v1h-11zM13 12h5v1h-5zM20 12h1v1h-1zM9 13h4v1h-4zM14 13h2v1h-2zM18 13h1v1h-1zM20 13h1v1h-1zM0 14h7v1h-7zM12 14h3v1h-3zM18 14h2v1h-2zM0 15h1v1h-1zM6 15h1v1h-1zM13 15h1v1h-1zM15 15h5v1h-5zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h1v1h-1zM9 16h1v1h-1zM13 16h5v1h-5zM0 17h1v1h-1zM2 17h3v1h-3zM6 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM16 17h2v1h-2zM19 17h1v1h-1zM0 18h1v1h-1zM2 18h3v1h-3zM6 18h1v1h-1zM9 18h2v1h-2zM13 18h3v1h-3zM18 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM9 19h1v1h-1zM11 19h2v1h-2zM17 19h1v1h-1zM20 19h1v1h-1zM0 20h7v1h-7zM8 20h3v1h-3zM12 20h3v1h-3zM16 20h2v1h-2zM20 20h1v1h-1z"/></symbol>
+    <symbol id="qr" viewBox="-2 -2 25 25"><rect x="-2" y="-2" width="25" height="25" rx="1.5" fill="#fafafa"/><path fill="#101014" d="M0 0h7v1h-7zM8 0h2v1h-2zM11 0h1v1h-1zM14 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM11 1h2v1h-2zM14 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h1v1h-1zM16 2h3v1h-3zM20 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h3v1h-3zM20 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h2v1h-2zM14 4h1v1h-1zM16 4h3v1h-3zM20 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM11 5h1v1h-1zM14 5h1v1h-1zM20 5h1v1h-1zM0 6h7v1h-7zM9 6h1v1h-1zM11 6h2v1h-2zM14 6h7v1h-7zM8 7h1v1h-1zM10 7h2v1h-2zM0 8h2v1h-2zM4 8h1v1h-1zM9 8h1v1h-1zM11 8h2v1h-2zM14 8h1v1h-1zM16 8h1v1h-1zM0 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM14 9h2v1h-2zM17 9h4v1h-4zM0 10h1v1h-1zM2 10h3v1h-3zM6 10h2v1h-2zM12 10h3v1h-3zM17 10h4v1h-4zM2 11h4v1h-4zM12 11h1v1h-1zM17 11h3v1h-3zM0 12h11v1h-11zM13 12h5v1h-5zM20 12h1v1h-1zM9 13h4v1h-4zM14 13h2v1h-2zM18 13h1v1h-1zM20 13h1v1h-1zM0 14h7v1h-7zM12 14h3v1h-3zM18 14h2v1h-2zM0 15h1v1h-1zM6 15h1v1h-1zM13 15h1v1h-1zM15 15h5v1h-5zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h1v1h-1zM9 16h1v1h-1zM13 16h5v1h-5zM0 17h1v1h-1zM2 17h3v1h-3zM6 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM16 17h2v1h-2zM19 17h1v1h-1zM0 18h1v1h-1zM2 18h3v1h-3zM6 18h1v1h-1zM9 18h2v1h-2zM13 18h3v1h-3zM18 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM9 19h1v1h-1zM11 19h2v1h-2zM17 19h1v1h-1zM20 19h1v1h-1zM0 20h7v1h-7zM8 20h3v1h-3zM12 20h3v1h-3zM16 20h2v1h-2zM20 20h1v1h-1z"/></symbol>
   </defs>
 </svg>
 
-<div class="top dark">
-  <div class="wrap">
+<main id="main" class="home">
 
-    <header class="hero">
-      <div>
-        <p class="eyebrow"><span class="node"></span>On the App Store for iPhone and iPad</p>
-        <h1>No Mac needed to drive your iPhone.</h1>
-        <p class="sub">RC Pair pairs your iPhone or iPad straight to a Windows, Linux or Mac computer you choose, over your own network. An agent or program on that computer can then see the screen and tap and type on it. No mirroring window, and no Mac left running.</p>
-        <details class="more-details hero-details">
-          <summary>Before you start</summary>
-        <p class="sub dim">One setup step puts Apple's developer disk image in a folder on your computer. Copying it from a Mac with Xcode is recommended, and a pinned public GitHub copy works too. The disk image is Apple's developer tools for the device. After that, your agent works the phone from your own computer.</p>
-        <p class="sub dim">You set it up on the device itself, with your own Apple account. The app sends us only a daily version check. You bring the computer and the agent.</p>
-        </details>
-        <div class="cta-row">
-          <a href="https://apps.apple.com/app/id6822097686" class="store-badge" data-t="app-store"><img src="brand/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
-          <a href="computer.html" class="btn btn-ghost" data-t="computer">Get the computer app <span class="os-row"><svg class="os" aria-hidden="true" focusable="false"><use href="#os-windows"/></svg><svg class="os" aria-hidden="true" focusable="false"><use href="#os-apple"/></svg><svg class="os" aria-hidden="true" focusable="false"><use href="#os-linux"/></svg></span></a>
-        </div>
-        <p class="hero-note dim">The phone app is on the App Store. The computer app runs on <a href="computer.html">Windows, Mac and Linux</a>. $36 covers your first 6 months, then $12 a month. Launch offer through January 7. <a href="#access">See both offers</a>. <a href="#how">See the five steps</a>.</p>
+  <header class="hero">
+    <div class="hero-copy">
+      <h1>No Mac needed to drive your iPhone.</h1>
+      <p class="sub">RC Pair pairs your iPhone or iPad straight to your own Windows, Mac or Linux computer. The agent you already use can then see the screen, tap and type.</p>
+      <div class="cta-row">
+        <a href="https://apps.apple.com/app/id6822097686" class="store-badge" data-t="app-store"><img src="brand/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
+        <a href="computer.html" class="btn btn-ghost" data-t="computer">Get the computer app <span class="os-row"><svg class="os" aria-hidden="true" focusable="false"><use href="#os-windows"/></svg><svg class="os" aria-hidden="true" focusable="false"><use href="#os-apple"/></svg><svg class="os" aria-hidden="true" focusable="false"><use href="#os-linux"/></svg></span></a>
       </div>
+      <p class="price"><b>$36 covers your first 6 months, then $12 a month.</b> Launch offer through January 7. <a href="#access">See both offers</a></p>
+    </div>
+    <figure class="hero-fig">
+      <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="shots/hero-dark.webp"><img src="shots/hero-light.webp" alt="RC Pair on an iPhone. A banner at the top reads Being controlled by Scout, from Studio PC, with a Stop button." width="600" height="900" fetchpriority="high"></picture></div>
+      <figcaption>The RC Pair app while an agent on your computer is using the phone.</figcaption>
+    </figure>
+  </header>
 
-      <figure class="hero-fig">
-        <svg viewBox="0 0 560 340" role="img" aria-labelledby="heroT heroD">
-          <title id="heroT">The phone and its orange node, paired with a computer</title>
-          <desc id="heroD">An iPhone on the left with an orange node docked into its edge. A dotted orange line carries the pairing key over your own network to a laptop on the right, which shows a QR code from rcpair receive.</desc>
-          <defs>
-            <linearGradient id="hNode" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6A1A"/><stop offset="1" stop-color="#F24E00"/></linearGradient>
-            <mask id="hSocket"><rect width="560" height="340" fill="#fff"/><circle cx="180" cy="158" r="43" fill="#000"/></mask>
-          </defs>
-          <!-- laptop -->
-          <rect x="300" y="58" width="240" height="178" rx="14" fill="#18181b" stroke="#e4e4e7" stroke-width="6"/>
-          <rect x="316" y="76" width="208" height="24" rx="6" fill="#27272a"/>
-          <circle cx="330" cy="88" r="4.5" fill="#FF5600"/>
-          <text x="342" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" fill="#e4e4e7">rcpair receive</text>
-          <use href="#qr" x="330" y="112" width="112" height="112"/>
-          <rect x="458" y="122" width="62" height="8" rx="4" fill="#a1a1aa"/>
-          <rect x="458" y="140" width="46" height="8" rx="4" fill="#a1a1aa"/>
-          <rect x="458" y="158" width="54" height="8" rx="4" fill="#a1a1aa"/>
-          <path d="M280 242h280l-14 22H294z" fill="#e4e4e7"/>
-          <rect x="384" y="242" width="72" height="6" rx="3" fill="#a1a1aa"/>
-          <!-- dotted pairing path -->
-          <path d="M214 158 C 248 158, 262 168, 296 168" fill="none" stroke="#FF5600" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 11"/>
-          <!-- phone with a socket cut for the node -->
-          <rect x="20" y="16" width="160" height="320" rx="34" fill="#e4e4e7" mask="url(#hSocket)"/>
-          <rect x="32" y="30" width="136" height="292" rx="24" fill="#18181b" mask="url(#hSocket)"/>
-          <rect x="74" y="40" width="52" height="14" rx="7" fill="#18181b"/>
-          <circle cx="62" cy="88" r="14" fill="#FF5600"/>
-          <path d="M55 88l5 5 9-10" fill="none" stroke="#18181b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <text x="48" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-weight="800" font-size="21" fill="#e4e4e7">All set</text>
-          <rect x="48" y="146" width="80" height="7" rx="3.5" fill="#a1a1aa"/>
-          <rect x="48" y="162" width="64" height="7" rx="3.5" fill="#a1a1aa"/>
-          <rect x="48" y="218" width="104" height="38" rx="10" fill="#27272a"/>
-          <rect x="58" y="233" width="58" height="7" rx="3.5" fill="#a1a1aa"/>
-          <rect x="48" y="266" width="104" height="38" rx="10" fill="#27272a"/>
-          <rect x="58" y="281" width="44" height="7" rx="3.5" fill="#a1a1aa"/>
-          <rect x="74" y="312" width="52" height="5" rx="2.5" fill="#e4e4e7"/>
-          <circle cx="180" cy="158" r="30" fill="url(#hNode)"/>
-          <!-- label on the pairing line -->
-          <g class="pill">
-            <rect x="185" y="196" width="110" height="32" rx="16" fill="#FF5600"/>
-            <text x="240" y="218" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="16" font-weight="700" fill="#fafafa">Pairing key</text>
-          </g>
-        </svg>
-        <ol class="legs">
-          <li><strong>Your iPhone or iPad</strong>You pair it in Settings</li>
-          <li class="mid"><strong>Your own network</strong>Wi-Fi or another phone's hotspot</li>
-          <li><strong>Your computer</strong>Runs your agent</li>
-        </ol>
-        <figcaption class="dim">The orange node is the pairing. Your computer runs rcpair receive, which shows a QR code. The pairing goes to it only when you tap Send.</figcaption>
-      </figure>
-      <a class="next" href="#what">Next: What it is →</a>
-    </header>
-  </div>
-</div>
-
-<main id="main">
-
-  <section class="block" id="what" aria-labelledby="what-h">
-    <div class="wrap">
-      <h2 id="what-h">What it is</h2>
-      <p>An app on your device and an app on your computer.</p>
-      <p class="lead dim">Together they give your computer the pairing it needs to work with your iPhone or iPad through Apple's developer services. It is not a jailbreak. RC Pair does not include or host any Apple software.</p>
-
-      <div class="parts">
-        <div class="part">
-          <div class="ico"><img src="brand/mark.svg" alt="" width="30" height="30"></div>
-          <div>
-            <p class="tag">The app</p>
-            <h3>RC Pair for iPhone and iPad</h3>
-            <p>Pairs the device in Settings with Developer Mode and a pairing code, then sends the pairing key
-              to your computer after you scan its QR code or paste its link. The app needs no cable. It does
-              not send the key to us. We have paired a real iPhone this way in testing.</p>
-            <details id="who" class="more-details" aria-labelledby="who-summary">
-              <summary id="who-summary">Who it is for and what you need</summary>
-
-      <div>
-        <h3 id="who-h">For anyone who wants their AI agent to control their own iPhone or iPad.</h3>
-        <p class="lead dim">The agent you already use, or a program you wrote, runs on your computer. It sees the screen, taps and types on your device.</p>
-        <p class="dim">RC Pair is for people 18 and older, and for a device you own, or one whose user knows about it and agreed.</p>
-      </div>
-      <div>
-        <h3>What you need</h3>
+  <section class="band" id="what" aria-labelledby="what-h"><div class="wrap">
+    <h2 id="what-h">One app on your phone, one on your computer.</h2>
+    <p class="intro-line">They talk over your own network. It uses Apple's developer services. It is not a jailbreak, and RC Pair does not include or host any Apple software.</p>
+    <div class="two">
+      <div><h3>On your iPhone or iPad</h3><p>It pairs the device in Settings, then sends the pairing key to one computer you choose. No cable, and no copy of the key comes to us.</p></div>
+      <div><h3>On your computer</h3><p>It keeps the link open and gives your own agent the tools to see the screen and tap. You bring the agent, such as Claude Code or Codex.</p></div>
+    </div>
+    <div class="rows">
+      <details id="who"><summary>What you need</summary><div class="inside">
+        <p>RC Pair is for people 18 and older, and for a device you own, or one whose user knows about it and agreed.</p>
         <ul class="needs">
           <li>
-            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="6" y="2" width="10" height="18" rx="2.6" fill="none" stroke="#e4e4e7" stroke-width="2"/><circle cx="16" cy="9" r="3" fill="#FF5600"/></svg></span>
-            <div><b>An iPhone or iPad you own, and your own Apple account</b><span>iOS or iPadOS 17 or later. On 26 or later RC Pair keeps running while you are in Settings. On 17 to 25 it gets about 30 seconds after you leave it, so go straight to Settings.</span></div>
+            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="6" y="2" width="10" height="18" rx="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="9" r="3" fill="#FF5600"/></svg></span>
+            <div><b>An iPhone or iPad you own, and your own Apple account</b><span>iOS or iPadOS 17 or later. iOS may stop RC Pair about 30 seconds after you leave it, so when you pair, go straight to Settings.</span></div>
           </li>
           <li>
-            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 9a11 11 0 0 1 16 0M6 12.4a6.6 6.6 0 0 1 10 0" fill="none" stroke="#e4e4e7" stroke-width="2" stroke-linecap="round"/><circle cx="11" cy="16.5" r="2.2" fill="#FF5600"/></svg></span>
+            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 9a11 11 0 0 1 16 0M6 12.4a6.6 6.6 0 0 1 10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="11" cy="16.5" r="2.2" fill="#FF5600"/></svg></span>
             <div><b>Wi-Fi, or a hotspot from another phone</b><span>The device's own cellular data does not work, and network changes can mean pairing again.</span></div>
           </li>
           <li>
-            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8.5" fill="none" stroke="#e4e4e7" stroke-width="2"/><circle cx="11" cy="11" r="3.4" fill="#FF5600"/></svg></span>
+            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="11" r="3.4" fill="#FF5600"/></svg></span>
             <div><b>The RC Pair computer app and Apple's disk image</b><span>Use the Windows, Mac or Linux app. The disk image is needed once per device and after iOS updates. RC Pair can copy it from Xcode on a Mac or download a pinned public GitHub copy. The older rcpair-receive pairing script is an alternative. It needs Python 3.9 or later, the cryptography package, and qrcode or the qrencode command to show the QR code.</span></div>
           </li>
           <li>
-            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 6l5 5-5 5" fill="none" stroke="#e4e4e7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15" cy="15" r="2.6" fill="#FF5600"/></svg></span>
+            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 6l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15" cy="15" r="2.6" fill="#FF5600"/></svg></span>
             <div><b>Your own agent or program</b><span>Such as Claude Code or Codex. RC Pair does not include an agent. It uses open tools such as idevice.</span></div>
           </li>
           <li>
-            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8.5" fill="none" stroke="#e4e4e7" stroke-width="2"/><path d="M11 6.5V11l3 2" fill="none" stroke="#FF5600" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+            <span class="ni"><svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 6.5V11l3 2" fill="none" stroke="#FF5600" stroke-width="2.2" stroke-linecap="round"/></svg></span>
             <div><b>About five minutes to pair</b><span>That covers the steps on the device, which restarts once. The disk image step is extra.</span></div>
           </li>
         </ul>
@@ -182,36 +114,18 @@
             Apple's developer services on the device, as described under <a href="#computer">On your computer</a>.
             Apple's disk image stayed through a restart on our iPhone running iOS 27. An iOS update removes it, and you put it back from the same folder. The image is not bundled. RC Pair can download it from GitHub or import it from Xcode.</p>
         </div>
-      </div>
-                </details>
-          </div>
-        </div>
-        <div class="part">
-          <div class="ico">
-            <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="5" width="24" height="16" rx="3" fill="none" stroke="#e4e4e7" stroke-width="2.4"/><path d="M1 25h28" stroke="#e4e4e7" stroke-width="2.4" stroke-linecap="round"/><path d="M8 11l3 2-3 2" fill="none" stroke="#FF5600" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 15h6" stroke="#e4e4e7" stroke-width="2.4" stroke-linecap="round"/></svg>
-          </div>
-          <div>
-            <p class="tag">On your computer</p>
-            <h3>The RC Pair computer app</h3>
-            <p>One program, <code>rcpair</code>, that you <a href="computer.html">download for Linux</a> and check against its published checksum and signature.
-              <code>rcpair receive</code> shows the QR code, receives the pairing from your phone over your own network, and saves it
-              on your computer. You run it, and you run your own agent. Its terms and notices come in the download.
-              It also runs as a Mac app. The older pairing script and its setup steps are on
-              <a href="https://github.com/rcpair/phone-open" data-t="repo">GitHub</a>.</p>
-            <details id="computer" class="more-details" aria-labelledby="computer-h">
-              <summary id="computer-h">What happens after pairing.</summary>
-
-      <p class="lead dim">The app pairs your phone. The rest happens on your computer. Each card says who does that part today.</p>
-
-      <ol class="cs-list">
+      </div></details>
+      <details id="computer"><summary>What happens after pairing</summary><div class="inside">
+        <p>The app pairs your phone. The rest happens on your computer. Each part says who does it today.</p>
+        <ol class="cs-list">
         <li class="cs">
           <div class="cs-art">
             <svg viewBox="0 0 60 60" aria-hidden="true">
-              <rect x="7" y="10" width="46" height="31" rx="4" fill="#18181b" stroke="#e4e4e7" stroke-width="3"/>
+              <rect x="7" y="10" width="46" height="31" rx="4" fill="#18181b" stroke="currentColor" stroke-width="3"/>
               <use href="#qr" x="12" y="15" width="21" height="21"/>
               <rect x="37" y="17" width="11" height="4" rx="2" fill="#a1a1aa"/>
               <circle cx="42.5" cy="30" r="4.5" fill="#FF5600"/>
-              <path d="M3 46h54l-5 6H8z" fill="#e4e4e7"/>
+              <path d="M3 46h54l-5 6H8z" fill="currentColor"/>
             </svg>
           </div>
           <div>
@@ -223,9 +137,9 @@
         <li class="cs">
           <div class="cs-art">
             <svg viewBox="0 0 60 60" aria-hidden="true">
-              <rect x="4" y="16" width="16" height="30" rx="4" fill="none" stroke="#e4e4e7" stroke-width="3"/>
-              <rect x="36" y="20" width="21" height="15" rx="2.5" fill="none" stroke="#e4e4e7" stroke-width="3"/>
-              <path d="M33 40h27" stroke="#e4e4e7" stroke-width="3" stroke-linecap="round"/>
+              <rect x="4" y="16" width="16" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
+              <rect x="36" y="20" width="21" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="3"/>
+              <path d="M33 40h27" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
               <path d="M22 31h12" stroke="#FF5600" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="0 6"/>
               <path d="M21 13a12 12 0 0 1 16 0M24.5 17a7 7 0 0 1 9 0" fill="none" stroke="#a1a1aa" stroke-width="2.5" stroke-linecap="round"/>
             </svg>
@@ -233,16 +147,16 @@
           <div>
             <h3>Open a link to the phone</h3>
             <p>A tool uses the pairing to reach the phone over Wi-Fi, or a hotspot from another phone. The phone's own cellular data does not work for this link.</p>
-            <p class="who"><span>The RC Pair computer app does this on <a href="computer.html">Linux</a>. It also runs on <a href="computer.html#mac">a Mac</a>. You can also use open tools such as <a href="https://github.com/jkcoxson/idevice">idevice</a>.</span></p>
+            <p class="who"><span>The <a href="computer.html">RC Pair computer app</a> does this on Windows, Mac and Linux. You can also use open tools such as <a href="https://github.com/jkcoxson/idevice">idevice</a>.</span></p>
           </div>
         </li>
         <li class="cs">
           <div class="cs-art">
             <svg viewBox="0 0 60 60" aria-hidden="true">
-              <rect x="15" y="4" width="30" height="52" rx="7" fill="none" stroke="#e4e4e7" stroke-width="3"/>
+              <rect x="15" y="4" width="30" height="52" rx="7" fill="none" stroke="currentColor" stroke-width="3"/>
               <circle cx="30" cy="30" r="10" fill="#FF5600"/>
-              <circle cx="30" cy="30" r="3" fill="#18181b"/>
-              <rect x="25" y="9" width="10" height="3" rx="1.5" fill="#e4e4e7"/>
+              <circle cx="30" cy="30" r="3" fill="#101014"/>
+              <rect x="25" y="9" width="10" height="3" rx="1.5" fill="currentColor"/>
             </svg>
           </div>
           <div>
@@ -254,7 +168,7 @@
         <li class="cs">
           <div class="cs-art">
             <svg viewBox="0 0 60 60" aria-hidden="true">
-              <rect x="15" y="4" width="30" height="52" rx="7" fill="none" stroke="#e4e4e7" stroke-width="3"/>
+              <rect x="15" y="4" width="30" height="52" rx="7" fill="none" stroke="currentColor" stroke-width="3"/>
               <rect x="21" y="13" width="7" height="7" rx="2" fill="#a1a1aa"/>
               <rect x="32" y="13" width="7" height="7" rx="2" fill="#a1a1aa"/>
               <rect x="21" y="24" width="7" height="7" rx="2" fill="#a1a1aa"/>
@@ -267,15 +181,15 @@
           <div>
             <h3>See the screen and tap</h3>
             <p>Control tools see the screen, tap, type and open apps.</p>
-            <p class="who">The RC Pair computer app on <a href="computer.html">Linux or Mac</a>, or open tools such as idevice.</p>
+            <p class="who">The <a href="computer.html">RC Pair computer app</a>, or open tools such as idevice.</p>
           </div>
         </li>
         <li class="cs">
           <div class="cs-art">
             <svg viewBox="0 0 60 60" aria-hidden="true">
-              <rect x="6" y="10" width="48" height="40" rx="5" fill="#18181b" stroke="#e4e4e7" stroke-width="3"/>
+              <rect x="6" y="10" width="48" height="40" rx="5" fill="#18181b" stroke="currentColor" stroke-width="3"/>
               <path d="M14 23l7 6-7 6" fill="none" stroke="#FF5600" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M26 35h14" stroke="#e4e4e7" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M26 35h14" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
             </svg>
           </div>
           <div>
@@ -285,312 +199,101 @@
           </div>
         </li>
       </ol>
-
-      <div class="app-note">
+        <div class="app-note">
         <h3>The RC Pair computer app</h3>
         <p>The computer app opens the link to your phone, keeps it open and gives your own agent the tools to see the
-          screen and tap. It runs on Linux, on a laptop or a server you reach over SSH, and as a Mac app. On Windows it is a signed app with a setup checklist at <a href="https://setup.rcpair.si/">setup.rcpair.si</a>. Apple's developer disk image is not bundled in the app. RC Pair can copy it from Xcode or download a pinned copy from GitHub when you choose, or when <code>rcpair serve</code> runs with no image present. Apple's terms govern the file.
+          screen and tap. It is an app with a window on Mac and Windows. On Linux it runs in a terminal, on a laptop or a server you reach over SSH. Windows has a setup checklist at <a href="https://setup.rcpair.si/">setup.rcpair.si</a>. Apple's developer disk image is not bundled in the app. RC Pair can copy it from Xcode or download a pinned copy from GitHub when you choose, or when <code>rcpair serve</code> runs with no image present. Apple's terms govern the file.
           <a href="computer.html">Download and set up</a>.</p>
-        <p>RC Pair itself runs no service that receives your phone's data.</p>
+        <p>Your phone's screen and its pairing key never come to us.</p>
       </div>
-                </details>
-          </div>
-        </div>
-      </div>
-      <a class="next" href="#how">Next: How it works →</a>
+      </div></details>
     </div>
-  </section>
+  </div></section>
 
+  <section id="how" aria-labelledby="how-h"><div class="wrap">
+    <h2 id="how-h">Four steps, about five minutes.</h2>
+    <p class="intro-line">The app walks you through each one. First it asks you to confirm that this is your device, or that its user knows and agreed, and that you are 18 or older.</p>
+    <ol class="walk">
+      <li><div class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="shots/step1-dark.webp"><img src="shots/step1-light.webp" alt="Step 1 in the app, Allow notifications" width="600" height="513" loading="lazy" decoding="async"></picture></div>
+        <div><span class="n">Step 1</span><h3>Allow notifications</h3>
+        <p>RC Pair uses them to show your 6-digit pairing code while you are in Settings, to remind you to come back after your device restarts, and to tell you when pairing finishes.</p>
+        <p>They are created on the device. We send no push messages.</p></div></li>
+      <li><div class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="shots/step2-dark.webp"><img src="shots/step2-light.webp" alt="Step 2 in the app, Turn on Developer Mode" width="600" height="513" loading="lazy" decoding="async"></picture></div>
+        <div><span class="n">Step 2</span><h3>Turn on Developer Mode</h3>
+        <p>iOS keeps the switch hidden until an app needs it.</p>
+        <ol class="do">
+          <li>In RC Pair, tap Show the switch in Settings. If iOS asks to find devices on your local network, tap Allow.</li>
+          <li>Open <b>Settings &gt; Privacy &amp; Security &gt; Developer Mode</b>, turn it on and tap Restart.</li>
+          <li>Unlock the device, tap Turn On and enter your passcode. iOS warns that Developer Mode lowers security.</li>
+        </ol>
+        <p>RC Pair never asks for your passcode.</p></div></li>
+      <li><div class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="shots/step3-dark.webp"><img src="shots/step3-light.webp" alt="Step 3 in the app, Pair" width="600" height="513" loading="lazy" decoding="async"></picture></div>
+        <div><span class="n">Step 3</span><h3>Pair with a 6-digit code</h3>
+        <ol class="do">
+          <li>Open <b>Settings &gt; Privacy &amp; Security &gt; Developer Mode</b>, then come back to RC Pair and tap Start.</li>
+          <li>Go straight back to Settings. You have about 30 seconds. Tap RC Pair under Other Devices, then tap Pair.</li>
+          <li>Type the 6-digit code RC Pair shows you. iOS may ask for your passcode.</li>
+        </ol>
+        <p>If RC Pair is not in the list, go back and tap Start once more. With the default setting, only this device can pair.</p></div></li>
+      <li><div class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="shots/step4-dark.webp"><img src="shots/step4-light.webp" alt="The app after step 4. All set, sent to Studio PC" width="600" height="513" loading="lazy" decoding="async"></picture></div>
+        <div><span class="n">Step 4</span><h3>Scan your computer's QR code</h3>
+        <ol class="do">
+          <li>On a Mac or Windows computer, open the RC Pair app and click Add a phone. On Linux, run <code>rcpair receive</code>.</li>
+          <li>Point the phone's Camera app at the code and tap the RC Pair button that pops up.</li>
+          <li>Check the computer's name and address, then tap Send.</li>
+        </ol>
+        <p>The pairing is not sent until you tap Send, and RC Pair sends it only to a private address. If the Camera can't read the code, copy the link to the device and tap Paste link.</p></div></li>
+    </ol>
+  </div></section>
 
-
-  <section class="block" id="how" aria-labelledby="how-h">
-    <div class="wrap">
-      <p class="kicker">How it works</p>
-      <h2 id="how-h">Five steps, about five minutes.</h2>
-      <p class="lead dim">RC Pair walks you through setup on your iPhone or iPad. It uses Apple's developer services. It is not a jailbreak.
-        The steps below match the numbered steps in the app.</p>
-
-      <div class="before">
-        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" style="flex:none; margin-top:2px"><circle cx="12" cy="12" r="10" fill="#18181b"/><path d="M7.5 12.2l3 3 6-6.4" fill="none" stroke="#FF5600" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <p><b>Before step 1.</b> RC Pair asks you to confirm that this is your device, or that its user knows and agreed, and that you are 18 or older.</p>
-      </div>
-
-      <ol class="steps">
-        <li class="step">
-          <details open>
-            <summary><span class="num">1</span><span>Allow notifications</span></summary>
-          <div class="card">
-            <div class="art">
-              <svg viewBox="0 0 240 160" aria-hidden="true">
-                <rect x="72" y="6" width="96" height="150" rx="20" fill="none" stroke="#e4e4e7" stroke-width="5"/>
-                <rect x="104" y="16" width="32" height="8" rx="4" fill="#e4e4e7"/>
-                <rect x="34" y="50" width="172" height="78" rx="14" fill="#e4e4e7"/>
-                <circle cx="56" cy="72" r="10" fill="#FF5600"/>
-                <text x="74" y="77" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="15" font-weight="700" fill="#18181b">RC Pair</text>
-                <rect x="48" y="90" width="112" height="7" rx="3.5" fill="#a1a1aa"/>
-                <rect x="48" y="105" width="140" height="7" rx="3.5" fill="#a1a1aa"/>
-                <circle cx="200" cy="48" r="9" fill="#FF5600"/>
-              </svg>
-            </div>
-            <div class="txt">
-              <p>RC Pair uses them to show your 6-digit pairing code while you are in Settings, to remind you to
-                come back after your device restarts, and to tell you when pairing finishes.</p>
-              <p>They are created on the device. We send no push messages.</p>
-            </div>
-          </div>
-          </details>
-        </li>
-
-        <li class="step">
-          <details>
-            <summary><span class="num">2</span><span>Make Developer Mode appear</span></summary>
-          <div class="card">
-            <div class="art">
-              <svg viewBox="0 0 240 160" aria-hidden="true">
-                <rect x="8" y="22" width="224" height="116" rx="14" fill="#e4e4e7"/>
-                <text x="24" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#27272a">SETTINGS</text>
-                <line x1="24" y1="64" x2="216" y2="64" stroke="#27272a" stroke-width="2"/>
-                <circle cx="34" cy="91" r="9" fill="#FF5600"/>
-                <text x="52" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="15" font-weight="700" fill="#18181b">Privacy &amp; Security</text>
-                <path d="M203 84l7 7-7 7" fill="none" stroke="#FF5600" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                <line x1="24" y1="118" x2="216" y2="118" stroke="#27272a" stroke-width="2"/>
-                <rect x="24" y="126" width="110" height="6" rx="3" fill="#a1a1aa"/>
-              </svg>
-            </div>
-            <div class="txt">
-              <p>iOS keeps the Developer Mode switch hidden until an app needs it. In RC Pair, tap Make it appear. If iOS asks to find devices on your local network, tap Allow. RC Pair then shows you the way to
-                <b>Settings &gt; Privacy &amp; Security &gt; Developer Mode</b>.</p>
-            </div>
-          </div>
-          </details>
-        </li>
-
-        <li class="step">
-          <details>
-            <summary><span class="num">3</span><span>Turn on Developer Mode and restart</span></summary>
-          <div class="card">
-            <div class="art">
-              <svg viewBox="0 0 240 160" aria-hidden="true">
-                <rect x="8" y="22" width="224" height="116" rx="14" fill="#e4e4e7"/>
-                <text x="24" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#27272a">PRIVACY &amp; SECURITY</text>
-                <line x1="24" y1="64" x2="216" y2="64" stroke="#27272a" stroke-width="2"/>
-                <text x="24" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="15" font-weight="700" fill="#18181b">Developer Mode</text>
-                <rect x="164" y="80" width="52" height="30" rx="15" fill="#FF5600"/>
-                <circle cx="200" cy="95" r="12" fill="#fafafa"/>
-                <line x1="24" y1="122" x2="216" y2="122" stroke="#27272a" stroke-width="2"/>
-              </svg>
-            </div>
-            <div class="txt">
-              <p>In <b>Settings &gt; Privacy &amp; Security &gt; Developer Mode</b>, turn the switch on and tap Restart.</p>
-              <p>When the device is back on, unlock it. iOS warns that Developer Mode lowers security and asks
-                you to tap Turn On and enter your passcode. RC Pair never asks for your passcode. Then open
-                RC Pair again and it picks up where you left off.</p>
-            </div>
-          </div>
-          </details>
-        </li>
-
-        <li class="step">
-          <details>
-            <summary><span class="num">4</span><span>Pair in Settings with a 6-digit code</span></summary>
-          <div class="card">
-            <div class="art">
-              <svg viewBox="0 0 240 160" aria-hidden="true">
-                <text x="120" y="40" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#a1a1aa">Type this code in Settings</text>
-                <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="24" font-weight="800" fill="#18181b" text-anchor="middle">
-                  <rect x="18" y="58" width="30" height="42" rx="8" fill="#e4e4e7"/><text x="33" y="88">4</text>
-                  <rect x="52" y="58" width="30" height="42" rx="8" fill="#e4e4e7"/><text x="67" y="88">1</text>
-                  <rect x="86" y="58" width="30" height="42" rx="8" fill="#e4e4e7"/><text x="101" y="88">8</text>
-                  <rect x="124" y="58" width="30" height="42" rx="8" fill="#e4e4e7"/><text x="139" y="88">0</text>
-                  <rect x="158" y="58" width="30" height="42" rx="8" fill="#e4e4e7"/><text x="173" y="88">2</text>
-                  <rect x="192" y="58" width="30" height="42" rx="8" fill="#FF5600"/><text x="207" y="88">7</text>
-                </g>
-                <rect x="70" y="118" width="100" height="26" rx="13" fill="#27272a"/>
-                <circle cx="88" cy="131" r="5" fill="#FF5600"/>
-                <text x="128" y="136" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#e4e4e7">Paired</text>
-              </svg>
-            </div>
-            <div class="txt">
-              <p>In RC Pair, tap Start, then go back to <b>Settings &gt; Privacy &amp; Security &gt; Developer Mode</b>.
-                Under Other Devices, tap RC Pair, then tap Pair. iOS may ask for your passcode. RC Pair shows a
-                6-digit code. Type it into Settings, and RC Pair shows Paired.</p>
-              <p>With the default setting, only this device can pair.</p>
-            </div>
-          </div>
-          </details>
-        </li>
-
-        <li class="step">
-          <details>
-            <summary><span class="num">5</span><span>Send to your computer</span></summary>
-          <div class="card">
-            <div class="art">
-              <svg viewBox="0 0 240 160" aria-hidden="true">
-                <rect x="62" y="4" width="116" height="152" rx="20" fill="none" stroke="#e4e4e7" stroke-width="5"/>
-                <rect x="72" y="18" width="96" height="120" rx="12" fill="#e4e4e7"/>
-                <text x="82" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#27272a">Computer</text>
-                <rect x="82" y="47" width="62" height="7" rx="3.5" fill="#18181b"/>
-                <text x="82" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#27272a">Address</text>
-                <rect x="82" y="79" width="70" height="7" rx="3.5" fill="#18181b"/>
-                <rect x="82" y="98" width="76" height="30" rx="10" fill="#FF5600"/>
-                <text x="120" y="118" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="15" font-weight="700" fill="#fafafa">Send</text>
-                <rect x="100" y="145" width="40" height="5" rx="2.5" fill="#e4e4e7"/>
-              </svg>
-            </div>
-            <div class="txt">
-              <p>Run <code>rcpair receive</code> on Linux, or open the Mac app. It shows a QR code and waits for the
-                pairing. You can run it yourself, or have your agent run it.</p>
-              <p>Open the Camera app on the device, point it at the QR code and tap the RC Pair button that pops
-                up. RC Pair shows the computer's name and address. Check them, then tap Send. Nothing leaves
-                your device until you do, and RC Pair sends only to a private address.</p>
-              <p>If the Camera can't read the code, get the link onto the device, for example by texting it to
-                yourself. Copy it, then tap Paste link in RC Pair.</p>
-              <p>RC Pair says All set. The computer app saves the pairing on your computer, by default in a
-                .rcpair folder in your home folder.</p>
-            </div>
-          </div>
-          </details>
-        </li>
+  <section class="band" id="stop" aria-labelledby="stop-h"><div class="wrap">
+    <h2 id="stop-h">Stop control from the phone, any time.</h2>
+    <p class="intro-line">You never need the computer's help to stop it. The banner's Stop button does not stop control by itself. It opens these steps.</p>
+    <div class="stopcols">
+      <div class="shot"><picture><source media="(prefers-color-scheme: dark)" srcset="shots/banner-dark.webp"><img src="shots/banner-light.webp" alt="The banner in the app: Being controlled by Scout, from Studio PC, and a Stop button" width="1000" height="560" loading="lazy" decoding="async"></picture></div>
+      <ol class="stoplist">
+        <li><span><b>Turn off Developer Mode</b> in Settings &gt; Privacy &amp; Security. Control stops. Turning off Wi-Fi also stops control while it is off.</span></li>
+        <li><span><b>Delete the pairing</b> on every computer you sent one to. If Developer Mode is turned on again, a computer that still has the key may be able to connect again.</span></li>
+        <li><span><b>Tap Delete RC Pair data on this device</b> in the app. It removes RC Pair's pairing identity and its keys, any pairing not yet sent and your consent record. It leaves computers you added to view, agent approvals and safety choices. Do this before you remove the app, because RC Pair's keys can stay on the device after it is removed.</span></li>
       </ol>
-
-      <div class="after">
-        <p><b>After pairing.</b> The computer you sent to now holds a key to this device.
-          <a href="#private">Treat it as full access</a>.</p>
-      </div>
-      <a class="next" href="#private">Next: Privacy →</a>
     </div>
-  </section>
-
-  <section class="block" aria-labelledby="private-h">
-    <div class="wrap">
-      <p class="kicker">What stays private</p>
-      <details class="sec" id="private">
-        <summary><h2 id="private-h">The app sends us only a version check.</h2></summary>
-        <div class="section-body">
-      <p class="lead dim">You do not need an account to use RC Pair. The app has no ads and no outside code that collects data. It sends us a daily app version check and anonymous usage counts, both of which you can turn off, and we run no server for pairing.</p>
-      <div class="grid">
-        <div class="tile wide">
-          <h3>Treat the key as full access</h3>
-          <p>The pairing key works like a key to this device. Software on a computer that holds it, including
-            any AI agent you run there, can see the screen and control it, the same as someone holding it.</p>
-        </div>
-        <div class="tile">
-          <h3>The key goes to one computer</h3>
-          <p>RC Pair sends the pairing key to one computer you choose, and only when you confirm. It encrypts
-            the pairing for that computer alone. It does not send the key to us.</p>
-        </div>
-        <div class="tile">
-          <h3>No recording in the app</h3>
-          <p>The app does not record the screen, log keystrokes or collect your location. Anything that reads
-            the screen runs on your computer, under your control.</p>
-        </div>
-        <div class="tile">
-          <h3>The agent is yours to run</h3>
-          <p>You run that computer and the agent. We do not. Your agent may send what it sees to the company
-            that runs it, under that company's own privacy terms.</p>
-        </div>
-        <div class="tile">
-          <h3>This website</h3>
-          <p>This site counts visits with our own counter. It sets no cookies, stores nothing on your device and loads no scripts from other companies. <a href="privacy.html#site">What it records</a>.</p>
-        </div>
-        <div class="tile wide">
-          <h3>You check, then you tap Send</h3>
-          <p>The pairing key does not leave your device until you check the computer's name and address and tap Send.</p>
-        </div>
-      </div>
-      <p class="more"><a href="privacy.html">Read the full privacy page</a></p>
-            </div>
-      </details>
-      <a class="next" href="#consent">Next: Consent →</a>
+    <div class="rows">
+      <details><summary>How to delete the pairing on each computer</summary><div class="inside"><p>On a Mac with the RC Pair desktop app, run <code>sudo "/Applications/RC Pair.app/Contents/Resources/bin/rcpair" service forget</code> with this device's ID. If you used the command line Mac download (its file name ends in <code>macos.dmg</code>), the path is <code>/Applications/RC Pair.app/Contents/MacOS/rcpair</code> instead. On Windows, run <code>rcpair service forget</code> with this device's ID in a terminal opened as administrator. Stop all access in the RC Pair window keeps the key. With the Linux download, run <code>rcpair forget</code> with this device's name or ID. It deletes this device's files in ~/.rcpair.</p></div></details>
+      <details id="consent"><summary>The banner, and who can set this up</summary><div class="inside">
+        <p>Turning on Developer Mode and pairing happen on the device, by the person holding it. Developer Mode needs the device passcode and a restart. Pairing needs a code typed into Settings. RC Pair cannot prove who owns a device. It asks the person holding it to confirm that it is theirs, or that the person who uses it knows and agreed.</p>
+        <p>RC Pair is for operating a device with the awareness of the person using it. The RC Pair computer app asks the phone to show the banner when an agent begins driving the device. You will not see it if Live Activities are off in iOS, if Show when an agent is using this iPhone is off in RC Pair, if the holder dismissed it, or if another tool is in control. Tapping the banner opens a screen that explains how to stop. It is a notice. It does not enforce anything. You can always stop control on the device.</p>
+      </div></details>
+      <details><summary>Didn't set this up?</summary><div class="inside"><p>Turn off Developer Mode, change your passcode and delete RC Pair. <a href="https://stopstalkerware.org">stopstalkerware.org</a> can help.</p></div></details>
     </div>
-  </section>
+  </div></section>
 
-  <section class="block" aria-labelledby="consent-h">
-    <div class="wrap">
-      <p class="kicker">Consent</p>
-      <details class="sec" id="consent">
-        <summary><h2 id="consent-h">Built for a device you own.</h2></summary>
-        <div class="section-body">
-      <p class="lead dim">RC Pair is for operating a device with the awareness of the person using it. RC Pair
-        cannot prove who owns a device. It asks the person holding it to confirm it is theirs, and the whole
-        setup happens on the device, in front of them.</p>
-      <div class="points">
-        <div class="point">
-          <h3>The holder sets it up</h3>
-          <p>Turning on Developer Mode and pairing happen on the device, by the person holding it. Developer
-            Mode needs the device passcode and a restart. Pairing needs a code typed into Settings. With the
-            default setting, only this device can pair.</p>
-        </div>
-        <div class="point">
-          <h3>A session banner</h3>
-          <p>When the controlling computer reports a session, the app shows a "being controlled" banner that
-            names the computer. Tapping it opens a screen that explains how to stop. The computer has to start
-            the banner, and iOS lets the holder dismiss it. It is a notice. It does not enforce anything.
-            The RC Pair computer app starts it when an agent begins driving the device. Other tools may not,
-            so you may not see it. You can always stop control on the device.</p>
-        </div>
-        <div class="point">
-          <h3>Stoppable from the device</h3>
-          <p>The holder can stop control from the phone without the computer's help. Turning off Wi-Fi stops
-            control while it is off. Turning off Developer Mode in Settings &gt; Privacy &amp; Security
-            stops control. Then delete both pairing files on your computer.</p>
-        </div>
-      </div>
-            </div>
-      </details>
-      <a class="next" href="#stop">Next: How to stop →</a>
+  <section id="private" aria-labelledby="private-h"><div class="wrap">
+    <h2 id="private-h">The pairing key is full access. Send it only to your own computer.</h2>
+    <p class="intro-line">Software on a computer that holds the key, including any AI agent you run there, can see the screen and control it, the same as someone holding the device.</p>
+    <div class="three">
+      <div><h3>It goes to one computer at a time</h3><p>The one you choose, and only when you check its name and address and tap Send. The pairing is encrypted for that computer alone. Computers you added earlier keep their key.</p></div>
+      <div><h3>The phone app does not record</h3><p>No screen recording, no keystroke log, no location. It sends us a daily version check and anonymous usage reports, and you can turn off both. If your agent saves a task to replay, the computer app keeps those steps on your computer.</p></div>
+      <div><h3>The agent is yours</h3><p>You run it. It may send what it sees to the company that makes it, under that company's own privacy terms.</p></div>
     </div>
-  </section>
-
-  <section class="block" aria-labelledby="stop-h">
-    <div class="wrap">
-      <p class="kicker">How to stop</p>
-      <details class="sec" id="stop">
-        <summary><h2 id="stop-h">Stop control from the device, any time.</h2></summary>
-        <div class="section-body">
-      <div class="stopwrap">
-        <div class="stopart">
-          <svg viewBox="0 0 240 150" aria-hidden="true">
-            <rect x="14" y="20" width="212" height="110" rx="14" fill="#e4e4e7"/>
-            <text x="30" y="50" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#27272a">PRIVACY &amp; SECURITY</text>
-            <line x1="30" y1="62" x2="210" y2="62" stroke="#27272a" stroke-width="2"/>
-            <text x="30" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,system-ui,sans-serif" font-size="15" font-weight="700" fill="#18181b">Developer Mode</text>
-            <rect x="158" y="78" width="52" height="30" rx="15" fill="#a1a1aa"/>
-            <circle cx="174" cy="93" r="12" fill="#fafafa"/>
-            <line x1="30" y1="120" x2="210" y2="120" stroke="#27272a" stroke-width="2"/>
-          </svg>
-        </div>
-        <div>
-          <ol class="stoplist">
-            <li><span><b>Turn off Developer Mode</b> in Settings &gt; Privacy &amp; Security. Control stops.</span></li>
-            <li><span><b>Delete the pairing</b> on every computer you sent one to. On a Mac set up with the RC Pair installer, run <code>sudo "/Applications/RC Pair.app/Contents/MacOS/rcpair" service forget</code> with this device's ID. On Windows, run <code>rcpair service forget</code> with this device's ID in a terminal opened as administrator. Stop all access in the RC Pair window keeps the key. With the Linux download, run <code>rcpair forget</code> with this device's name or ID. It deletes this device's files in ~/.rcpair. If Developer Mode is turned on again, a computer that still has the key may be able to connect again.</span></li>
-            <li><span><b>Tap Delete RC Pair data on this device</b> in the app. It removes RC Pair's identity and keys, any pairing not yet sent and your consent record. Do this before you remove the app, because RC Pair's keys can stay on the device after it is removed.</span></li>
-          </ol>
-          <p class="dim" style="margin-top:16px">Turning off Wi-Fi also stops control while it is off.</p>
-          <div class="help">
-            <p>Didn't set this up? Turn off Developer Mode, change your passcode and delete RC Pair.
-              <a href="https://stopstalkerware.org">stopstalkerware.org</a> can help.</p>
-          </div>
-        </div>
-      </div>
-            </div>
-      </details>
-      <a class="next" href="#faq">Next: FAQ →</a>
+    <div class="rows">
+      <details><summary>Accounts and this website</summary><div class="inside">
+        <p>The computer app uses <a href="privacy.html#account">an RC Pair account</a> for setup. The iPhone app needs no RC Pair account. It has no ads and no outside code that collects data. We run no server for pairing.</p>
+        <p>This site counts visits with our own counter. It sets no cookies and loads no scripts from other companies. On the <a href="characters/">characters page</a>, choosing <b>Keep it in this browser</b> saves your character file only in that browser. <a href="privacy.html#site">What it records</a>.</p>
+      </div></details>
     </div>
-  </section>
+    <p class="more"><a href="privacy.html">Read the full privacy page</a></p>
+  </div></section>
 
-  <section class="block" id="faq" aria-labelledby="faq-h">
-    <div class="wrap">
-      <p class="kicker">Questions</p>
-      <h2 id="faq-h">Short answers.</h2>
-      <div class="faq">
+  <section id="faq" aria-labelledby="faq-h"><div class="wrap faq-wrap">
+    <h2 id="faq-h">Questions</h2>
+    <div class="faq">
         <details>
           <summary>Is RC Pair a jailbreak?</summary>
           <div class="a"><p>No. It uses Apple's developer services. RC Pair does not include or host any Apple software.</p></div>
         </details>
         <details>
           <summary>Do I need a Mac?</summary>
-          <div class="a"><p>Not to run it. Use the RC Pair Linux program or Mac app. Your agent can drive the phone from Linux, so no Mac has to stay on. For the disk image, Xcode on a Mac is the recommended source. Without one, the computer app can download a pinned public GitHub copy of Apple's file instead. On our iPhone running iOS 27 the image stayed through a restart. The image is not bundled in the app, and Apple's terms govern the file. The older rcpair-receive pairing script is an alternative for Mac or Linux that needs Python.</p></div>
+          <div class="a"><p>Not to run it. Use the RC Pair computer app on Windows, Linux or Mac. Your agent can drive the phone from Linux, so no Mac has to stay on. For the disk image, Xcode on a Mac is optional. The computer app can download a pinned public GitHub copy of Apple's file instead. On our iPhone running iOS 27 the image stayed through a restart. The image is not bundled in the app, and Apple's terms govern the file. The older rcpair-receive pairing script is an alternative for Mac or Linux that needs Python.</p></div>
         </details>
         <details>
           <summary>How is this different from tools that use iPhone Mirroring?</summary>
@@ -617,13 +320,12 @@
         </details>
         <details>
           <summary>Will I see when a computer is in control?</summary>
-          <div class="a"><p>The RC Pair computer app starts a "being controlled" banner when an agent begins driving the device. Other tools may not start it, so you may not see it. iOS lets you dismiss the banner. You can always stop control on the device, as described
+          <div class="a"><p>Usually. The RC Pair computer app asks the phone to show a "being controlled" banner when an agent begins driving it. You will not see it if Live Activities are off in iOS, if you turned the banner off in RC Pair or dismissed it, or if another tool is in control. Tapping it opens the steps to stop. You can always stop control on the device, as described
             under <a href="#stop">How to stop</a>.</p></div>
         </details>
         <details>
           <summary>What does RC Pair send to you?</summary>
-          <div class="a"><p>Nothing. Nothing about your device, its screen or the pairing comes to us unless you email us,
-            share crash reports with developers or test RC Pair through TestFlight. The
+          <div class="a"><p>The phone app sends a daily version check and <a href="privacy.html#diagnostics">anonymous usage reports</a>. You can turn off both. The computer app has an account, so we keep your email, your billing records, your linked computers and a scrambled ID for each phone you pair with a computer, which we use to count phones on your plan. Your screen, your pairing key and your phone's name never come to us, unless you choose to send them when you email us or report a problem. The
             <a href="privacy.html">privacy page</a> has the details.</p></div>
         </details>
         <details>
@@ -635,42 +337,35 @@
         </details>
         <details>
           <summary>Who makes RC Pair?</summary>
-          <div class="a"><p>Rising Creek Construction LLC, a Texas company.</p></div>
+          <div class="a"><p>Rising Creek Construction LLC, a commercial general contractor in Springtown, Texas. It also makes <a href="https://treadconnection.si/">Tread Connection</a>.</p></div>
         </details>
       </div>
-      <a class="next" href="#access">Next: Get RC Pair →</a>
     </div>
-  </section>
+  </div></section>
 
-  <section class="access dark" id="access" aria-labelledby="access-h">
-    <div class="wrap inner">
-      <div>
-        <h2 id="access-h">Get RC Pair.</h2>
-        <p class="dim">The phone app is on the App Store. The computer app runs on <a href="computer.html">Windows, Mac and Linux</a>.</p>
-        <div class="offers">
-          <p><strong>$36 covers your first 6 months, then $12 a month.</strong> Launch offer through January 7.</p>
-          <p>Or start with a 7-day trial on your card, then $12 a month. Cancel anytime.</p>
-          <p class="dim">Extra phones $5 a month. 3 phones and 2 computers included.</p>
-        </div>
-        <p class="dim">Questions or a TestFlight beta invite: support@rcpair.si.</p>
-      </div>
-      <div class="access-ctas">
-        <a href="https://apps.apple.com/app/id6822097686" class="store-badge" data-t="app-store"><img src="brand/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
-        <a href="https://setup.rcpair.si/" class="btn btn-solid" data-t="signup">Sign up for the computer app</a>
-      </div>
-      <a class="next" href="computer.html">Next: Computer app →</a>
+  <section class="band" id="access" aria-labelledby="access-h"><div class="wrap">
+    <h2 id="access-h">Get RC Pair</h2>
+    <p class="intro-line">Start on your phone, then add the computer app for Windows, Mac or Linux.</p>
+    <div class="plans">
+      <div class="plan"><p class="amount">$36 for 6 months</p><p>Then $12 a month. Launch offer through January 7.</p></div>
+      <div class="plan"><p class="amount">7-day trial</p><p>On your card, then $12 a month. Cancel anytime.</p></div>
     </div>
-  </section>
-
+    <p class="dim">3 phones and 2 computers included. Extra phones $5 a month.</p>
+    <div class="cta-row">
+      <a href="https://apps.apple.com/app/id6822097686" class="store-badge" data-t="app-store"><img src="brand/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
+      <a href="https://setup.rcpair.si/" class="btn btn-solid" data-t="signup">Sign up for the computer app</a>
+    </div>
+    <p class="price">Questions, or a TestFlight beta invite: <a href="mailto:support@rcpair.si">support@rcpair.si</a></p>
+  </div></section>
 </main>
 
 <footer class="dark">
   <div class="wrap">
     <div class="foot-top">
-      <a class="lockup" href="./"><img src="brand/lockup-dark.svg" alt="RC Pair" width="808" height="260"></a>
+      <a class="lockup" href="./"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/lockup-dark.svg"><img src="brand/lockup.svg" alt="RC Pair" width="808" height="260"></picture></a>
       <div class="foot-links">
         <a href="#how">How it works</a>
-        <a href="#consent">Consent design</a>
+        <a href="#consent">Consent</a>
         <a href="privacy.html">Privacy</a>
         <a href="https://github.com/rcpair/phone-open" data-t="repo">GitHub</a>
         <a href="mailto:support@rcpair.si?subject=RC%20Pair%20misuse%20report" data-t="report-misuse">Report misuse</a>
