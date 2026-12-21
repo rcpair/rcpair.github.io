@@ -138,7 +138,7 @@ shasum -a 256 -c --ignore-missing SHA256SUMS</code></pre>
         <div class="step-body">
       <p>Complete the phone app's setup through pairing in Settings, then come back here to send the pairing.</p>
       <p>Check the box to confirm this is your phone or its user agreed. Follow the app window to its QR code.</p>
-      <p>On the phone, open Apple's Camera app (not RC Pair) and point it at the code. Tap the link it shows to open RC Pair. Check the computer's name and address, then tap Send.</p>
+      <p>On the phone, tap <b>Scan the QR code</b> in RC Pair and point it at the code, or point Apple's Camera app at the code and tap the link it shows. Check the computer's name and address, then tap Send.</p>
       <p>Your phone and Mac must reach each other over a private network, such as the same Wi-Fi.</p>
         </div>
       </details>
@@ -241,7 +241,7 @@ rcpair --version</code></pre>
       </div>
       <p>Use a terminal that supports color to see the QR code. RC Pair waits up to ten minutes. It listens on all of the computer's network interfaces while it waits. The phone sends only to a private address, and only after you tap Send.</p>
       <p>On a server, add <code>--host</code> with the server's Tailscale IP address if RC Pair picks the wrong one. The phone still needs Wi-Fi, or a hotspot from another phone. Its own cellular data does not work.</p>
-      <p>On the phone, open Apple's Camera app (not RC Pair) and point it at the code. Tap the link it shows to open RC Pair. Check the computer's name and address, then tap Send.</p>
+      <p>On the phone, tap <b>Scan the QR code</b> in RC Pair and point it at the code, or point Apple's Camera app at the code and tap the link it shows. Check the computer's name and address, then tap Send.</p>
       <p>Over SSH, the QR code shows in the terminal. Or copy the <code>rcpair://</code> link it prints and tap Paste link in the phone app.</p>
         </div>
       </details>
