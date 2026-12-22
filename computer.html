@@ -278,7 +278,7 @@ systemctl --user daemon-reload
 systemctl --user enable --now rcpair
 loginctl enable-linger "$USER"</code></pre>
       </div>
-      <p>The last line keeps it running on a server after you log out. To stop it, run <code>systemctl --user stop rcpair</code>. To stop it from the phone, turn off Developer Mode in Settings, Privacy and Security.</p>
+      <p>The last line keeps it running on a server after you log out. To stop it, run <code>systemctl --user stop rcpair</code>. To stop control from the phone, turn off Developer Mode in Settings, Privacy and Security, then restart the phone.</p>
       <h4>Optional: turn off the image download</h4>
       <p>This only suits a server that already has an imported image. With the download off and no image, the phone cannot finish setup.</p>
       <p>To turn the download off for a terminal session, run <code>RCPAIR_DDI_FETCH=0 rcpair serve</code>. For the background service, create this settings file.</p>
