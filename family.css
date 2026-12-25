@@ -344,13 +344,13 @@ section.setup:has(+ section.setup){padding-bottom:16px}
 .walk li:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,340px)}
 @media (max-width:760px){.walk li,.walk li:nth-child(even){grid-template-columns:minmax(0,1fr)}}
 
-/* Home page only: the needs line, button edges, line ends and tap sizes. The setup steps (.walk) are left alone. */
+/* Home page only: the needs line, button edges, line ends and tap sizes. The setup steps, the second privacy note and the answers are left alone. */
 .home .needs-line{margin:8px 0 0; font-size:14px; color:var(--muted)}
 .home .btn-ghost:not(:hover){border-color:var(--line-strong)}
 .js .home-page .menu-btn{border-color:var(--line-strong)}
 .nb,.home .hero .price a{white-space:nowrap}
 .home .hero .price a{display:inline-block; padding:11px 0; margin:-11px 0}
-.home .hero .sub,.home .hero .price,.home .needs-line,.home .intro-line,.home .two p,.home .three p,.home .stoplist li,.home-page .fine{text-wrap:pretty}
+.home .hero .sub,.home .hero .price,.home .needs-line,.home .intro-line,.home .two p,.home .three>div:not(:nth-child(2)) p,.home .stoplist li,.home-page .fine{text-wrap:pretty}
 .home .three h3,.home summary{text-wrap:balance}
 @media (max-width:760px){.home-page .foot-links a{min-width:44px}}
 /* 36px needs about 353px of line; this keeps the headline on two lines from 360 up */
