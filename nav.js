@@ -39,5 +39,15 @@
   document.addEventListener('click', function (e) {
     if (!e.target.closest('.site-nav')) set(false);
   });
+  // Safari sends no click for a tap on plain words, so a press outside the header closes the menu.
+  var header = btn.closest('.site-header');
+  document.addEventListener('pointerdown', function (e) {
+    if (!header.contains(e.target)) set(false);
+  });
+  // Inside the header wait for the click: Safari moves a near miss onto the button, and closing on the press would
+  // let that click open the menu again.
+  header.addEventListener('click', function (e) {
+    if (!btn.contains(e.target) && !links.contains(e.target)) set(false);
+  });
   document.documentElement.classList.add('js');
 })();
