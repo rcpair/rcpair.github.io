@@ -75,12 +75,12 @@
     </article>
     <article class="platform" data-os="windows" aria-labelledby="windows-h">
       <h3 id="windows-h"><svg class="os" aria-hidden="true" focusable="false"><use href="#os-windows"/></svg>Windows</h3>
-      <p>A Windows app with a window, signed by Rising Creek Construction.</p>
+      <p>A Windows app with a window, signed by Rising Creek Construction LLC.</p>
       <p class="version">Version 0.2.1. 64-bit Windows.</p>
       <div class="downloads-actions">
         <a class="btn btn-ghost" href="https://setup.rcpair.si/" data-t="dl-windows">Download for Windows</a>
       </div>
-      <p class="steps-link"><a href="https://setup.rcpair.si/">Windows setup checklist</a></p>
+      <p class="steps-link"><a href="#windows">Windows setup steps ↓</a></p>
     </article>
     <article class="platform" data-os="linux" aria-labelledby="linux-card-h">
       <h3 id="linux-card-h"><svg class="os" aria-hidden="true" focusable="false"><use href="#os-linux"/></svg>Linux and servers</h3>
@@ -140,6 +140,69 @@ shasum -a 256 -c --ignore-missing SHA256SUMS</code></pre>
       <p>Check the box to confirm this is your phone or its user agreed. Follow the app window to its QR code.</p>
       <p>On the phone, open Apple's Camera app (not RC Pair) and point it at the code. Tap the link it shows to open RC Pair. Check the computer's name and address, then tap Send.</p>
       <p>Your phone and Mac must reach each other over a private network, such as the same Wi-Fi.</p>
+        </div>
+      </details>
+    </li>
+    <li class="step">
+      <details>
+        <summary><span class="num">4</span><span>Get the disk image</span></summary>
+        <div class="step-body">
+      <p>Under Phone setup files, click Download to get a pinned public copy of Apple's developer disk image from GitHub. If you already have the files in a folder, click Import from folder instead.</p>
+      <p>RC Pair checks every file against fixed checksums. We host nothing. Apple's terms govern the file.</p>
+      <p>The download contacts GitHub. With either source, preparing the image for your phone contacts Apple's signing server, which receives your device's identifiers.</p>
+        </div>
+      </details>
+    </li>
+    <li class="step">
+      <details>
+        <summary><span class="num">5</span><span>Connect your agent</span></summary>
+        <div class="step-body">
+      <p>Under Agents, connect yours, such as Claude Code or Codex. The agent and RC Pair must run on the same computer. Running the agent on a different computer is not supported yet.</p>
+      <div class="note">
+        <p>RC Pair tells your agent not to tap Apple's consent screens. It cannot stop an agent that does, so watch the phone while it works. Your agent may send what it sees to the company that runs it.</p>
+      </div>
+        </div>
+      </details>
+    </li>
+  </ol>
+  <p class="dim">Tell us what breaks at support@rcpair.si.</p>
+    </div>
+  </details>
+</div></section>
+
+<section class="setup" aria-labelledby="windows-setup-h"><div class="wrap">
+  <details class="sec" id="windows">
+    <summary><h2 id="windows-setup-h">Set up on Windows</h2></summary>
+    <div class="section-body">
+  <p class="setup-intro">Install the app, then use its window to pair your phone. You need a 64-bit Windows computer.</p>
+  <p>Your phone needs Wi-Fi, or a hotspot from another phone, to reach the computer. The phone's own cellular data does not work.</p>
+  <ol class="steps" role="list">
+    <li class="step">
+      <details open>
+        <summary><span class="num">1</span><span>Download and check it</span></summary>
+        <div class="step-body">
+      <p>Sign up at <a href="https://setup.rcpair.si/">setup.rcpair.si</a>, then download RC Pair Setup for Windows there.</p>
+      <p>In your Downloads folder, right-click the file, choose Properties, then open the Digital Signatures tab. The signer must be Rising Creek Construction LLC. If that tab is missing or shows another name, stop and do not open the file.</p>
+        </div>
+      </details>
+    </li>
+    <li class="step">
+      <details>
+        <summary><span class="num">2</span><span>Install and open</span></summary>
+        <div class="step-body">
+      <p>Open the file you downloaded. It installs for your Windows account. If Windows shows a warning first, check that the publisher is Rising Creek Construction LLC before you continue.</p>
+      <p>Open RC Pair, read the notice and click Accept and continue. To link the computer to your account, click Get a code for this computer at <a href="https://setup.rcpair.si/">setup.rcpair.si</a>, put the code in the RC Pair window and click Link this computer.</p>
+        </div>
+      </details>
+    </li>
+    <li class="step">
+      <details>
+        <summary><span class="num">3</span><span>Pair your phone</span></summary>
+        <div class="step-body">
+      <p>Complete the phone app's setup through pairing in Settings, then come back here to send the pairing.</p>
+      <p>In the RC Pair window, click Add a phone to show the QR code.</p>
+      <p>On the phone, open Apple's Camera app (not RC Pair) and point it at the code. Tap the link it shows to open RC Pair. Check the computer's name and address, then tap Send.</p>
+      <p>Your phone and computer must reach each other over a private network, such as the same Wi-Fi.</p>
         </div>
       </details>
     </li>
@@ -256,7 +319,7 @@ rcpair --version</code></pre>
 rcpair image status</code></pre>
       </div>
       <p><code>rcpair status</code> lists your phone once it is paired. Until a disk image is in place, <code>rcpair image status</code> prints an error about a missing BuildManifest.plist. That is expected.</p>
-      <p>The phone needs Apple's developer disk image once per device, and again after an iOS update. The Mac app's window has a Download button under Phone setup files. The app also includes a command line tool. To copy the image from Xcode, with RC Pair in Applications and Xcode installed, run <code>"/Applications/RC Pair.app/Contents/Resources/bin/rcpair" image import</code> in Terminal on the Mac.</p>
+      <p>The phone needs Apple's developer disk image once per device, and again after an iOS update. The app window on Mac and Windows has a Download button under Phone setup files. The app also includes a command line tool. To copy the image from Xcode, with RC Pair in Applications and Xcode installed, run <code>"/Applications/RC Pair.app/Contents/Resources/bin/rcpair" image import</code> in Terminal on the Mac.</p>
       <p>For a server, run that command on the Mac, then copy <code>~/.rcpair/ddi</code> from the Mac to the server. Run <code>rcpair image import &lt;folder&gt;</code> on the server with the copied folder's path. See <code>rcpair image import --help</code> for import options.</p>
       <p>If no image is present, <code>rcpair serve</code> also downloads a pinned public copy onto your computer. It checks every file against fixed checksums. We host nothing.</p>
       <div class="note">
