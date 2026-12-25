@@ -343,3 +343,11 @@ section.setup:has(+ section.setup){padding-bottom:16px}
 .walk li{grid-template-columns:minmax(0,340px) minmax(0,1fr)}
 .walk li:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,340px)}
 @media (max-width:760px){.walk li,.walk li:nth-child(even){grid-template-columns:minmax(0,1fr)}}
+
+/* First-visit clarity (12/18): one main button, a quiet second step, a plain reason beside setup steps. */
+.home .stepnote{margin:20px 0 0; font-size:14px; color:var(--muted)}
+.home .stepnote + .cta-row{margin-top:10px; align-items:center; gap:8px 20px}
+.btn-quiet{display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 4px; color:var(--text); font-size:15px; font-weight:500; text-decoration:underline; text-underline-offset:3px}
+.btn-quiet:hover{color:var(--muted)}
+.home .rel{margin:12px 0 0; max-width:34em; font-size:14px; line-height:1.5; color:var(--muted)}
+.why{font-size:14px; color:var(--muted)}
